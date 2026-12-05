@@ -1,0 +1,91 @@
+{
+  "name": "zenyth",
+  "displayName": "Zenyth",
+  "description": "Use Zenyth's terminal from VS Code: open it, hand it the code you select, and see the edits it asks to make as diffs.",
+  "version": "0.1.0",
+  "publisher": "zenyth",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zenyth-ai/zenyth-app"
+  },
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "AI",
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "zenyth.open",
+        "title": "Open in terminal",
+        "category": "Zenyth"
+      },
+      {
+        "command": "zenyth.addSelection",
+        "title": "Add selection to chat",
+        "category": "Zenyth"
+      },
+      {
+        "command": "zenyth.addFile",
+        "title": "Add file to chat",
+        "category": "Zenyth"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "zenyth.addSelection",
+        "key": "ctrl+alt+k",
+        "mac": "cmd+alt+k",
+        "when": "editorTextFocus"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "zenyth.addSelection",
+          "group": "zenyth"
+        }
+      ],
+      "editor/title/context": [
+        {
+          "command": "zenyth.addFile",
+          "group": "zenyth"
+        }
+      ],
+      "explorer/context": [
+        {
+          "command": "zenyth.addFile",
+          "group": "zenyth"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Zenyth",
+      "properties": {
+        "zenyth-ai.command": {
+          "type": "string",
+          "default": "zenyth",
+          "description": "The command that starts Zenyth in the terminal."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p .",
+    "test": "tsc -p . && node --test out/test/*.test.js",
+    "package": "tsc -p . && vsce package"
+  },
+  "devDependencies": {
+    "@types/node": "~22.20.0",
+    "@types/vscode": "~1.90.0",
+    "@vscode/vsce": "^4.1.0",
+    "typescript": "~5.9.3"
+  }
+}
