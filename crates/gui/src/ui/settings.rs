@@ -2183,7 +2183,7 @@ fn appearance_page(
     let grain = toggle_row(
         "grain",
         "Film grain",
-        "A faint grain on the frame and the empty pages, as zenyth-ai.com has. Never over the conversation, code or diffs.",
+        "A faint grain on the frame and the empty pages, as zenyth.sbs has. Never over the conversation, code or diffs.",
         grain,
         chat,
         cx,

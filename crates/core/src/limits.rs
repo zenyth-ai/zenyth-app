@@ -46,7 +46,7 @@ fn streams(host: &str) -> usize {
     match host {
         "localhost" | "127.0.0.1" | "[::1]" => 2,
         "api.openai.com" => 16,
-        "api.zenyth-ai.com" | "openrouter.ai" => 8,
+        "api.zenyth.sbs" | "openrouter.ai" => 8,
         _ => 4,
     }
 }

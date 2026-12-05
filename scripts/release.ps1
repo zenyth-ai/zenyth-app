@@ -170,7 +170,7 @@ function Sign([string] $tag) {
     if (-not $draft) { Fail "$tag is already published." }
     if (-not (Test-Path $key)) { Fail "No key at $key. Set ZENYTH_RELEASE_KEY to where it is." }
     $openssl = Openssl
-    $base = if ($env:ZENYTH_RELEASE_BASE) { $env:ZENYTH_RELEASE_BASE.TrimEnd('/') } else { "https://api.zenyth-ai.com/app/releases/$tag" }
+    $base = if ($env:ZENYTH_RELEASE_BASE) { $env:ZENYTH_RELEASE_BASE.TrimEnd('/') } else { "https://api.zenyth.sbs/app/releases/$tag" }
 
     $work = Join-Path ([IO.Path]::GetTempPath()) "zenyth-sign-$tag"
     Remove-Item -Recurse -Force $work -ErrorAction SilentlyContinue
@@ -201,7 +201,7 @@ function Sign([string] $tag) {
     }
     $manifest = [ordered]@{
         version   = $version
-        notes     = 'https://zenyth-ai.com/changelog'
+        notes     = 'https://zenyth.sbs/changelog'
         platforms = $platforms
     }
     $latest = Join-Path $work 'latest.json'

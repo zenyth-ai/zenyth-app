@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://github.com/zenyth-ai/zenyth-app/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/zenyth-ai/zenyth-app?include_prereleases&label=release&color=1f4fd8"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-1f4fd8"></a>
-  <a href="https://zenyth-ai.com"><img alt="zenyth-ai.com" src="https://img.shields.io/badge/web-zenyth--ai.com-00126b"></a>
+  <a href="https://zenyth.sbs"><img alt="zenyth.sbs" src="https://img.shields.io/badge/web-zenyth--ai.com-00126b"></a>
 </p>
 
 <p align="center">
@@ -47,7 +47,7 @@ Zenyth is an agent with its own cloud and wallet. It builds on your computer or 
 - **Chats that make things**: web search with sources, files, photos, QR codes, and Word or PDF export.
 
 **Any model, honest cost**
-- Hosted models on your Zenyth account (see [prices](https://zenyth-ai.com/price)), your ChatGPT or Claude plan, OpenAI, Anthropic, Gemini, xAI, OpenRouter, OpenCode Go/Zen, Ollama, or any base URL.
+- Hosted models on your Zenyth account (see [prices](https://zenyth.sbs/price)), your ChatGPT or Claude plan, OpenAI, Anthropic, Gemini, xAI, OpenRouter, OpenCode Go/Zen, Ollama, or any base URL.
 - Every answer shows its tokens and what it cost. A provider can have several accounts, and a request moves to your next one when a plan runs out.
 
 **Extensible**
@@ -108,4 +108,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Small, focused pull requests are welcome
 
 ## License
 
-MIT, © 2026 [Zenyth](https://zenyth-ai.com). GPUI and GPUI Kit are Apache-2.0. Phosphor Icons are MIT.
+MIT, © 2026 [Zenyth](https://zenyth.sbs). GPUI and GPUI Kit are Apache-2.0. Phosphor Icons are MIT.

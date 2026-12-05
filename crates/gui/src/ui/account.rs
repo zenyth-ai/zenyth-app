@@ -312,7 +312,7 @@ fn billing(chat: &Entity<Chat>, this: &Chat, account: &Account, cx: &App) -> Div
                 .text_xs()
                 .text_color(cx.theme().muted_foreground)
                 .child(if this.teams.is_empty() {
-                    "Not in a team. Create or join one at zenyth-ai.com/dashboard/team."
+                    "Not in a team. Create or join one at zenyth.sbs/dashboard/team."
                 } else {
                     "One pays for each call, never both. Same choice as /team in the terminal."
                 }),

@@ -770,7 +770,7 @@ pub(crate) mod tests {
     fn a_model_here_stands_in_only_once_the_hosted_one_cannot_be_reached() {
         let _seams = SEAMS.lock().unwrap_or_else(|e| e.into_inner());
         let hosted = Connection {
-            endpoint: "https://api.zenyth-ai.com/v1".into(),
+            endpoint: "https://api.zenyth.sbs/v1".into(),
             model: "auto".into(),
             ..Default::default()
         };
@@ -790,7 +790,7 @@ pub(crate) mod tests {
     fn standing_in_takes_the_best_model_here_that_runs_and_heeds_the_setting() {
         let (_lock, _scratch) = shelved("reach-stand-in", &["bonsai-2-4b", "bonsai-2-9b"]);
         let hosted = Connection {
-            endpoint: "https://api.zenyth-ai.com/v1".into(),
+            endpoint: "https://api.zenyth.sbs/v1".into(),
             model: "auto".into(),
             effort: "high".into(),
             ..Default::default()

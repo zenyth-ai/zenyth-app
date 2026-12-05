@@ -3624,7 +3624,7 @@ pub(crate) mod tests {
         let dir = crate::store::tests::Scratch::new("search-zenyth-setting");
         unsafe { std::env::set_var("AGENT_DATA_DIR", &*dir) };
         let now = Instant::now();
-        let asked = || match Gateways::default().known("https://api.zenyth-ai.com/v1", true, now) {
+        let asked = || match Gateways::default().known("https://api.zenyth.sbs/v1", true, now) {
             Known::Sells(models) => models,
             _ => Vec::new(),
         };

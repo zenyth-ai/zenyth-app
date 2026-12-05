@@ -3,7 +3,7 @@ use gpui_component::popover::Popover;
 use std::path::PathBuf;
 
 /// The user guide on the website, opened from the account menu.
-const GUIDE: &str = "https://zenyth-ai.com/docs";
+const GUIDE: &str = "https://zenyth.sbs/docs";
 /// The window width from which the palette's button says what it does:
 /// below it, its words would crowd the bar.
 const COMMAND_WORDS: Pixels = px(960.);

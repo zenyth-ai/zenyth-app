@@ -13,7 +13,7 @@ impl Provider for ThisComputer {
             name: crate::on_device::NAME,
             base: crate::on_device::BASE,
             blurb: "Models downloaded to this computer. Work offline; nothing leaves it.",
-            docs: "https://zenyth-ai.com",
+            docs: "https://zenyth.sbs",
             tier: Tier::Free,
         }
     }

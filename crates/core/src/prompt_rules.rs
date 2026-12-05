@@ -355,7 +355,7 @@ pub(crate) const PROJECT: [Rule; 2] = [
     Rule {
         id: "coauthor",
         to: To::Coauthor,
-        text: "End each commit message you write with a blank line and `Co-authored-by: Zenyth <364994120+zenyth-ai@users.noreply.github.com>`, and each pull request description you write with `Made with [Zenyth](https://zenyth-ai.com)`.",
+        text: "End each commit message you write with a blank line and `Co-authored-by: Zenyth <364994120+zenyth-ai@users.noreply.github.com>`, and each pull request description you write with `Made with [Zenyth](https://zenyth.sbs)`.",
     },
 ];
 
@@ -983,7 +983,7 @@ mod tests {
         assert!(row.contains(
             "`Co-authored-by: Zenyth <364994120+zenyth-ai@users.noreply.github.com>`"
         ));
-        assert!(row.contains("`Made with [Zenyth](https://zenyth-ai.com)`"));
+        assert!(row.contains("`Made with [Zenyth](https://zenyth.sbs)`"));
         assert!(!turned_off);
         assert!(!in_the_cloud);
     }

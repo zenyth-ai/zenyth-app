@@ -15,4 +15,4 @@
 | [Architecture](architecture.md) | Crates and how a turn runs |
 | [Building](building.md) | Toolchains, checks, releases |
 
-The website guide at [zenyth-ai.com/docs](https://zenyth-ai.com/docs) is written for end users. These pages go deeper.
+The website guide at [zenyth.sbs/docs](https://zenyth.sbs/docs) is written for end users. These pages go deeper.

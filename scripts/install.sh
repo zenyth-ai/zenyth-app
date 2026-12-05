@@ -1,7 +1,7 @@
 #!/bin/sh
 # Zenyth for Linux and macOS.
 #
-#   curl -fsSL https://zenyth-ai.com/install.sh | sh
+#   curl -fsSL https://zenyth.sbs/install.sh | sh
 #
 # This only delivers the program. On Linux it downloads the latest release
 # into a temporary folder and hands over to `zenyth setup`, which asks your

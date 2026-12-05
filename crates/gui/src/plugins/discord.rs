@@ -11,7 +11,7 @@ use std::time::{Duration, SystemTime, UNIX_EPOCH};
 /// Discord application id. Override with ZENYTH_DISCORD_APP_ID.
 /// The large image asset must be uploaded to that app's Art Assets as `zenyth`.
 const APP_ID: &str = "1550477901332484147";
-const SITE: &str = "https://zenyth-ai.com";
+const SITE: &str = "https://zenyth.sbs";
 
 /// Shown as the second line when activity is hidden. One is picked at random.
 const PHRASES: &[&str] = &[

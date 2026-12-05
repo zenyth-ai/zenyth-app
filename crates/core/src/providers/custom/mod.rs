@@ -10,7 +10,7 @@ impl Provider for Custom {
             name: "Custom",
             base: "",
             blurb: "Any OpenAI-compatible server. Paste the base URL.",
-            docs: "https://zenyth-ai.com/docs/gateways",
+            docs: "https://zenyth.sbs/docs/gateways",
             tier: Tier::ApiKey,
         }
     }

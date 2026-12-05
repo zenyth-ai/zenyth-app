@@ -3810,7 +3810,7 @@ more"
         };
         retire_gateway(&mut s);
         assert_eq!(s.gateway, "Zenyth");
-        assert_eq!(s.endpoint, "https://api.zenyth-ai.com/v1");
+        assert_eq!(s.endpoint, "https://api.zenyth.sbs/v1");
         assert!(s.model.is_empty());
 
         let mut s = Settings {
@@ -6089,7 +6089,7 @@ pub(crate) mod tests {
         // As a build from before the light theme wrote it.
         std::fs::write(
             &file,
-            r#"{"endpoint":"https://api.zenyth-ai.com/v1","model":"a/model","skip_approvals":true}"#,
+            r#"{"endpoint":"https://api.zenyth.sbs/v1","model":"a/model","skip_approvals":true}"#,
         )
         .unwrap();
 
@@ -6136,7 +6136,7 @@ pub(crate) mod tests {
         // As a build from before previews wrote it.
         std::fs::write(
             &file,
-            r#"{"endpoint":"https://api.zenyth-ai.com/v1","model":"a/model"}"#,
+            r#"{"endpoint":"https://api.zenyth.sbs/v1","model":"a/model"}"#,
         )
         .unwrap();
         let mut store = load();

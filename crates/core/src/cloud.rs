@@ -1,5 +1,5 @@
 //! Zenyth Cloud: tasks run on our servers instead of this computer, for
-//! when it is off or cannot run them. A task goes to cloud.zenyth-ai.com with
+//! when it is off or cannot run them. A task goes to cloud.zenyth.sbs with
 //! the signed-in account's token, runs as `zenyth -p` in a container there,
 //! and its answer comes back here. A thread carries a task on: its folder and
 //! session wait on the server between messages.
@@ -9,7 +9,7 @@
 use serde::{Deserialize, Serialize};
 use std::time::Duration;
 
-const CLOUD: &str = "https://cloud.zenyth-ai.com";
+const CLOUD: &str = "https://cloud.zenyth.sbs";
 
 fn url(path: &str) -> String {
     let base = std::env::var("ZENYTH_CLOUD").unwrap_or_else(|_| CLOUD.to_owned());

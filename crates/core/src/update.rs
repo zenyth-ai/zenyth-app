@@ -937,9 +937,9 @@ mod tests {
 
     fn manifest(version: &str) -> String {
         format!(
-            r#"{{"version":"{version}","notes":"https://zenyth-ai.com/changelog","platforms":{{"{}":{{
-              "window":{{"url":"https://api.zenyth-ai.com/app/releases/v{version}/w","sha256":"aa","size":1}},
-              "terminal":{{"url":"https://api.zenyth-ai.com/app/releases/v{version}/t","sha256":"bb","size":1}}}}}}}}"#,
+            r#"{{"version":"{version}","notes":"https://zenyth.sbs/changelog","platforms":{{"{}":{{
+              "window":{{"url":"https://api.zenyth.sbs/app/releases/v{version}/w","sha256":"aa","size":1}},
+              "terminal":{{"url":"https://api.zenyth.sbs/app/releases/v{version}/t","sha256":"bb","size":1}}}}}}}}"#,
             platform()
         )
     }
@@ -1100,12 +1100,12 @@ mod tests {
     fn plain_http_is_refused_except_on_this_computer() {
         let url = |s: &str| reqwest::Url::parse(s).unwrap();
         assert!(allowed(&url(
-            "https://api.zenyth-ai.com/app/releases/latest/latest.json"
+            "https://api.zenyth.sbs/app/releases/latest/latest.json"
         )));
         assert!(allowed(&url("http://127.0.0.1:8787/x")));
         assert!(allowed(&url("http://localhost:8787/x")));
-        assert!(!allowed(&url("http://api.zenyth-ai.com/x")));
-        assert!(!allowed(&url("ftp://api.zenyth-ai.com/x")));
+        assert!(!allowed(&url("http://api.zenyth.sbs/x")));
+        assert!(!allowed(&url("ftp://api.zenyth.sbs/x")));
         assert!(!allowed(&url("file:///C:/x")));
     }
 

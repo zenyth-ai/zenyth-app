@@ -49,4 +49,4 @@ The sidebar has New session, Capabilities (tabs Skills, Tools and MCP), Activity
 - Profiles: separate data folders, switched or made (empty, or cloned) under Profile in the window's account menu; see `settings-and-data.md`.
 - Schedules: a prompt that runs on a timer, made with New job on the Scheduled jobs page, or by asking in a chat (added once the user says yes). They run while the window, the terminal or `zenyth serve` is open.
 
-If this skill is silent, say so and web_fetch https://zenyth-ai.com/docs; never invent a menu, setting or command.
+If this skill is silent, say so and web_fetch https://zenyth.sbs/docs; never invent a menu, setting or command.

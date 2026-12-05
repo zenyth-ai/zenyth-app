@@ -1,6 +1,6 @@
 //! A faint film grain for the window's chrome and empty pages.
 //!
-//! zenyth-ai.com draws noise over its whole page. The window keeps it to places
+//! zenyth.sbs draws noise over its whole page. The window keeps it to places
 //! nobody reads for long -- the title bar, the sidebar, the empty chat and the
 //! settings backdrop -- and never lays it over the transcript, code or diffs.
 //! gpui has no tiled image, so a canvas paints one 512px tile across its

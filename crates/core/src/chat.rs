@@ -16255,7 +16255,7 @@ mod tests {
         let (endpoint, heard) = here_server(Vec::new());
         let (_seams, _lock, _scratch) = on_this_computer("chat-here-standing", &endpoint, 8_192);
         let hosted = Connection {
-            endpoint: "https://api.zenyth-ai.com/v1".into(),
+            endpoint: "https://api.zenyth.sbs/v1".into(),
             model: "auto".into(),
             key: "ltr_test".into(),
             ..connection()

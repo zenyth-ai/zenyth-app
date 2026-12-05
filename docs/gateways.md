@@ -4,7 +4,7 @@ A gateway is a model provider. You can set up as many as you like. The model men
 
 | Gateway | Base URL | Key |
 |---|---|---|
-| Zenyth | `https://api.zenyth-ai.com/v1` | Sign in |
+| Zenyth | `https://api.zenyth.sbs/v1` | Sign in |
 | OpenAI | `https://api.openai.com/v1` | Required |
 | ChatGPT | `https://chatgpt.com/backend-api/codex` | Sign in (plugin) |
 | Claude | `https://api.anthropic.com/v1` | Sign in (plugin) |
@@ -112,11 +112,11 @@ In the terminal, `/local` (or `zenyth local`) lists every model with its verdict
 
 ## Hosted models
 
-When you are signed in, the Zenyth gateway serves chat models from several providers with no key. Each request is paid from your credit at the prices on the [models page](https://zenyth-ai.com/dashboard/models).
+When you are signed in, the Zenyth gateway serves chat models from several providers with no key. Each request is paid from your credit at the prices on the [models page](https://zenyth.sbs/dashboard/models).
 
 - **Credit**: bought from $1, and it never expires. Once it runs out, hosted requests are refused. Your own keys keep working, and requests move to them as described above. On the Free plan, a refused request offers **Upgrade subscription**, and in the terminal a line links to the upgrade page. **Add credit** opens the credit page instead.
 - **Free models**: some hosted models are free each day, as the models page and your dashboard list them. On a Free plan with no credit, those stay usable while the rest are greyed out: the window's picker marks them **Free today**, and the terminal's `/model` marks them "(free today)". Each comes with a daily allowance; once it is used up, the model is greyed out with the others ("free · used up today" in the terminal) until 00:00 UTC, or until you upgrade or add credit.
 - **Pro** ($20/month): $20 of credit each month, lower prices, higher rate limits, and Zenyth Cloud.
 - **Team** ($18 per seat per month, 2–5 seats): a shared credit pool, per-member spending limits and an audit log. Each machine picks who pays with `/team`.
 
-Spending is shown per day and per model on the [usage page](https://zenyth-ai.com/dashboard/usage).
+Spending is shown per day and per model on the [usage page](https://zenyth.sbs/dashboard/usage).

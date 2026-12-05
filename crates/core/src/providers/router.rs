@@ -716,7 +716,7 @@ mod tests {
         let ready = [
             (
                 "Zenyth",
-                "https://api.zenyth-ai.com/v1".to_owned(),
+                "https://api.zenyth.sbs/v1".to_owned(),
                 "ltr".to_owned(),
             ),
             (
@@ -739,7 +739,7 @@ mod tests {
     #[test]
     fn this_computer_is_never_an_account_for_another_model() {
         let primary = Connection {
-            endpoint: "https://api.zenyth-ai.com/v1".into(),
+            endpoint: "https://api.zenyth.sbs/v1".into(),
             model: "bonsai-2-4b".into(),
             ..Default::default()
         };

@@ -25,7 +25,7 @@ use crate::chat::{self as backend};
 
 /// The website the browser is sent to. `ZENYTH_WEB` points it elsewhere,
 /// such as `http://localhost:5173` while working on the site.
-const WEBSITE: &str = "https://zenyth-ai.com";
+const WEBSITE: &str = "https://zenyth.sbs";
 
 /// Where the browser is sent. The callback port is added as a query, the way
 /// every local-callback sign-in does it.
@@ -36,7 +36,7 @@ fn authorize() -> String {
 
 /// The account API. `ZENYTH_API` points it elsewhere, such as
 /// `http://localhost:8787` while working on it.
-const API: &str = "https://api.zenyth-ai.com";
+const API: &str = "https://api.zenyth.sbs";
 
 pub(crate) fn api(path: &str) -> String {
     let base = std::env::var("ZENYTH_API").unwrap_or_else(|_| API.to_owned());
@@ -977,7 +977,7 @@ mod tests {
         if std::env::var_os("ZENYTH_WEB").is_none() {
             assert_eq!(
                 super::checkout(),
-                "https://zenyth-ai.com/dashboard/billing"
+                "https://zenyth.sbs/dashboard/billing"
             );
         }
     }

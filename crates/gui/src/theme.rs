@@ -26,7 +26,7 @@ pub(crate) const MONO_FONT: &str = "DejaVu Sans Mono";
 
 pub(crate) const WORDMARK_FONT: &str = "Georgia";
 
-// zenyth-ai.com's Night palette, Paper turned over: Paper lays a little blue
+// zenyth.sbs's Night palette, Paper turned over: Paper lays a little blue
 // over its page for the frame, and Night frames a dark ink page in the
 // brand's deep blue dimmed to just below the page's depth, so the work leads
 // and electric blue is left to the things you press. The colours are plain

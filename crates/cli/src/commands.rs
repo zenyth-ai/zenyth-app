@@ -2041,7 +2041,7 @@ fn help(workspace: Option<&std::path::Path>, rest: &str, moved: &[(String, Strin
         }
     }
     render::blank();
-    render::line(&render::dim("The guide: https://zenyth-ai.com/docs"));
+    render::line(&render::dim("The guide: https://zenyth.sbs/docs"));
 }
 
 /// Open keybindings.json in the user's editor, made first when there is
@@ -2611,7 +2611,7 @@ fn team(runner: &mut Runner) {
     let options: Vec<&str> = labels.iter().map(String::as_str).collect();
     let detail = if teams.is_empty() {
         vec![
-            "You are not in a team yet. Create or join one at zenyth-ai.com/dashboard/team."
+            "You are not in a team yet. Create or join one at zenyth.sbs/dashboard/team."
                 .to_owned(),
         ]
     } else {
@@ -6908,7 +6908,7 @@ fn account_search_line(account: Option<&zenyth_core::auth::Account>, chosen: boo
     match (chosen, broke) {
         (true, _) => format!("○ {name:<10} Not in use · the service you chose is used instead"),
         (false, true) => format!(
-            "○ {name:<10} No credit · add some at zenyth-ai.com to search through your account; DuckDuckGo answers until then"
+            "○ {name:<10} No credit · add some at zenyth.sbs to search through your account; DuckDuckGo answers until then"
         ),
         (false, false) => format!(
             "● {name:<10} In use · through your account, {} (/search zenyth)",
@@ -7834,12 +7834,12 @@ mod tests {
             "smart · Zenyth (in use · free · used up today)"
         );
 
-        let checkout = "https://zenyth-ai.com/dashboard/checkout";
+        let checkout = "https://zenyth.sbs/dashboard/checkout";
         let pages = [checkout.to_owned(), format!("{checkout}?plan=credits")];
         let [why, instead] = unpaid_lines(Some("Custom"), false, &pages);
         assert_eq!(
             why,
-            "Left as it was: Zenyth's hosted models need credit. Add credit at https://zenyth-ai.com/dashboard/checkout"
+            "Left as it was: Zenyth's hosted models need credit. Add credit at https://zenyth.sbs/dashboard/checkout"
         );
         assert_eq!(
             instead,
@@ -7852,7 +7852,7 @@ mod tests {
         let [why, instead] = unpaid_lines(Some("Custom"), true, &pages);
         assert_eq!(
             why,
-            "Left as it was: its free allowance is used up today and comes back at 00:00 UTC. Add credit at https://zenyth-ai.com/dashboard/checkout?plan=credits"
+            "Left as it was: its free allowance is used up today and comes back at 00:00 UTC. Add credit at https://zenyth.sbs/dashboard/checkout?plan=credits"
         );
         assert_eq!(
             instead,
@@ -7870,7 +7870,7 @@ mod tests {
         // Ollama and the hosted pool are not where a message is sent instead.
         assert_eq!(
             unpaid_instead(&["Zenyth", "Ollama", "OpenAI"], checkout),
-            "/model OpenAI to pick one there, or add credit at https://zenyth-ai.com/dashboard/checkout"
+            "/model OpenAI to pick one there, or add credit at https://zenyth.sbs/dashboard/checkout"
         );
         let alone = unpaid_instead(&["Zenyth", "Ollama"], checkout);
         assert!(alone.contains("/connect") && !alone.contains("/model Ollama"));

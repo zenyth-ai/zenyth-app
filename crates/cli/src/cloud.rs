@@ -26,7 +26,7 @@ Options
       --branch <name>        the branch to clone
       --tier <tier>          light (512 MB), normal (1 GB) or heavy (2 GB);
                              light unless set
-      --model <name>         a hosted model (see zenyth-ai.com/dashboard/models);
+      --model <name>         a hosted model (see zenyth.sbs/dashboard/models);
                              the cloud's default unless set
       --thread <id>          carry on an earlier run's thread: its folder and
                              conversation, kept on the server between runs

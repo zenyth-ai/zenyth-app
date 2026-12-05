@@ -10,9 +10,9 @@ impl Provider for Zenyth {
     fn info(&self) -> ProviderInfo {
         ProviderInfo {
             name: crate::gateway::ZENYTH,
-            base: "https://api.zenyth-ai.com/v1",
+            base: "https://api.zenyth.sbs/v1",
             blurb: "Your Zenyth account. Hosted models, charged to your credit. No key.",
-            docs: "https://zenyth-ai.com/docs/hosted-models",
+            docs: "https://zenyth.sbs/docs/hosted-models",
             tier: Tier::Credit,
         }
     }

@@ -1,6 +1,6 @@
 ﻿# Zenyth for Windows.
 #
-#   iex (irm https://zenyth-ai.com/install.ps1)
+#   iex (irm https://zenyth.sbs/install.ps1)
 #
 # This only delivers the program. It downloads the latest release into a
 # temporary folder and hands over to `zenyth setup`, which asks your name,

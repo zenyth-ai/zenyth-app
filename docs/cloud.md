@@ -41,7 +41,7 @@ Say "keep it running" and the result stays up as a worker. That fits a scheduler
 
 ## Web apps
 
-A web app gets its own address, `https://lc-<id>.zenyth.si`.
+A web app gets its own address, `https://lc-<id>.zenyth.sbs`.
 
 - It wakes on a visit and sleeps after ten minutes without one.
 - It is awake at most eight hours a day.
@@ -51,7 +51,7 @@ A web app gets its own address, `https://lc-<id>.zenyth.si`.
 
 A task can also run any public image, from Docker Hub, ghcr.io or quay.io. Ask for one ("host a Minecraft server for my friends", "run Postgres for this app") and the task sets it up and tests it.
 
-- **Ports.** A web port gets the app's address. A game or database port (tcp or udp) gets a public address such as `play.zenyth.si:20001`, which the task's answer and the Cloud page show.
+- **Ports.** A web port gets the app's address. A game or database port (tcp or udp) gets a public address such as `play.zenyth.sbs:20001`, which the task's answer and the Cloud page show.
 - **Sleeping.** A container sleeps when nobody is connected and wakes on the first connection. A sleeping Minecraft server shows "Asleep. Join to wake it." in the server list, and the first player to join is asked to join again while it starts, in about 30 seconds. To keep one up all the time, ask for it to stay online. It's then billed by the hour like a service.
 - **Size.** Memory as for web apps and services, 0.25 to 2 CPUs, and up to 10 GB of disk for its files. A container that outgrows its disk is stopped, with a message saying so.
 - **Your files stay.** The thread's folder is the container's data folder (`/data`), so a world or a database is kept between sleeps. Its `.env` holds the container's settings.
@@ -60,7 +60,7 @@ A task can also run any public image, from Docker Hub, ghcr.io or quay.io. Ask f
 
 ## Pricing
 
-Compute costs about $6 per GB-month, charged by the second. A container's files are free up to 1 GB; past that, storage is $0.10 per GB-month, charged by the hour. Model calls are billed like any hosted request. Every charge appears under Cloud on the [usage page](https://zenyth-ai.com/dashboard/usage).
+Compute costs about $6 per GB-month, charged by the second. A container's files are free up to 1 GB; past that, storage is $0.10 per GB-month, charged by the hour. Model calls are billed like any hosted request. Every charge appears under Cloud on the [usage page](https://zenyth.sbs/dashboard/usage).
 
 ## Limits and data
 
